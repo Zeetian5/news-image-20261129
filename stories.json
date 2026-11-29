@@ -1,0 +1,376 @@
+{
+ "day": "Sunday 29 November 2026",
+ "leads": [
+  {
+   "headline": "Spain Votes in Snap Election",
+   "label": "38.7 million choose a new Congress. Polls put the centre-right PP ahead, likely needing far-right Vox to govern; Sánchez fights to keep power.",
+   "lat": 40.4,
+   "lon": -3.7,
+   "place": "Madrid",
+   "region": "EUROPE",
+   "scene": "ballot"
+  },
+  {
+   "headline": "Iran Says Tanker Hit Mine in Hormuz",
+   "label": "Tehran says a tanker burned east of the strait and two more turned back. The claim is unverified; US command denies Iran's accounts.",
+   "lat": 26.5,
+   "lon": 56.3,
+   "place": "Strait of Hormuz",
+   "region": "MIDDLE EAST",
+   "scene": "strait"
+  },
+  {
+   "headline": "Taiwan's Final Count: KMT Holds Taipei",
+   "label": "All 22 races counted: KMT 11, DPP 10, one independent. Chiang Wan-an re-elected in Taipei; voters back ending the nuclear-free policy.",
+   "lat": 25.0,
+   "lon": 121.6,
+   "place": "Taipei",
+   "region": "ASIA-PACIFIC",
+   "scene": "taipei"
+  }
+ ],
+ "stories": [
+  {
+   "headline": "Russia Says 1,017 Drones Downed in a Night",
+   "label": "Defence ministry says many were aimed at Moscow, a second straight night of mass attacks.",
+   "lat": 55.8,
+   "lon": 37.6,
+   "place": "Moscow",
+   "region": "EUROPE"
+  },
+  {
+   "headline": "Russian Drones Kill 10 Civilians in Ukraine",
+   "label": "Seven die in Nizhyn, officials say; Kyiv calls November Moscow's costliest month of the war.",
+   "lat": 50.4,
+   "lon": 30.5,
+   "place": "Kyiv",
+   "region": "EUROPE"
+  },
+  {
+   "headline": "Italy Clashes With Ukraine Over Libya Strike",
+   "label": "Meloni protests Kyiv's unannounced drone hit on Russian ships off Libya.",
+   "lat": 41.9,
+   "lon": 12.5,
+   "place": "Rome",
+   "region": "EUROPE"
+  },
+  {
+   "headline": "Cyber Attack Takes UK Benefits Offline",
+   "label": "DWP confirms pensions and benefits systems were hit and taken down.",
+   "lat": 51.5,
+   "lon": -0.1,
+   "place": "London",
+   "region": "EUROPE"
+  },
+  {
+   "headline": "Europe to Decide First Human Space Plan",
+   "label": "Ministers weigh a historic first programme for European crewed spaceflight.",
+   "lat": 48.9,
+   "lon": 2.3,
+   "place": "Paris",
+   "region": "EUROPE"
+  },
+  {
+   "headline": "Armenia Moves to Remove Russian Guards",
+   "label": "Yerevan plans the full withdrawal of Russian border guards.",
+   "lat": 40.2,
+   "lon": 44.5,
+   "place": "Yerevan",
+   "region": "EUROPE"
+  },
+  {
+   "headline": "Zelenskyy Curbs Reporting of Strike Damage",
+   "label": "Decree bars media from publishing the effects of Russian hits on infrastructure.",
+   "lat": 50.4,
+   "lon": 30.5,
+   "place": "Kyiv",
+   "region": "EUROPE"
+  },
+  {
+   "headline": "Saudi Defences Down Three Houthi Missiles",
+   "label": "Coalition says ballistic missiles aimed at Riyadh and the Eastern Province were destroyed.",
+   "lat": 24.6,
+   "lon": 46.7,
+   "place": "Riyadh",
+   "region": "MIDDLE EAST"
+  },
+  {
+   "headline": "Houthis Claim Five Attacks on Saudi Sites",
+   "label": "Group says it struck Riyadh airport, the Jazan refinery and power stations in 48 hours.",
+   "lat": 15.4,
+   "lon": 44.2,
+   "place": "Sanaa",
+   "region": "MIDDLE EAST"
+  },
+  {
+   "headline": "Third US Carrier Joins Hormuz Standoff",
+   "label": "The US blockade holds as shipping through the strait stays far below normal.",
+   "lat": 26.5,
+   "lon": 56.3,
+   "place": "Strait of Hormuz",
+   "region": "MIDDLE EAST"
+  },
+  {
+   "region": "MIDDLE EAST",
+   "headline": "US Command Denies Iran Tanker Claims",
+   "label": "CENTCOM rejects Tehran's accounts of seized tankers near the strait.",
+   "place": "Strait of Hormuz",
+   "lat": 26.5,
+   "lon": 56.3
+  },
+  {
+   "headline": "Netanyahu Offers Rival First Turn as PM",
+   "label": "Unity offer to Eisenkot aims to break Israel's election deadlock.",
+   "lat": 31.8,
+   "lon": 35.2,
+   "place": "Jerusalem",
+   "region": "MIDDLE EAST"
+  },
+  {
+   "headline": "Strike Kills Two MSF Staff at Gaza Clinic",
+   "label": "Aid group says two of its workers died in an Israeli strike on a medical facility.",
+   "lat": 31.4,
+   "lon": 34.3,
+   "place": "Gaza",
+   "region": "MIDDLE EAST"
+  },
+  {
+   "headline": "Eight States Urge Palestinian Elections",
+   "label": "European countries call on Abbas to hold a vote in early 2027.",
+   "lat": 31.9,
+   "lon": 35.2,
+   "place": "Ramallah",
+   "region": "MIDDLE EAST"
+  },
+  {
+   "headline": "Beijing: Taiwan Vote Won't Stop Reunification",
+   "label": "Taiwan Affairs Office says the result cannot change the 'historical trend'.",
+   "lat": 39.9,
+   "lon": 116.4,
+   "place": "Beijing",
+   "region": "ASIA-PACIFIC"
+  },
+  {
+   "headline": "Taipei Urges Talks Without Preconditions",
+   "label": "Taiwan's Mainland Affairs Council asks Beijing to respect voters' choices.",
+   "lat": 25.0,
+   "lon": 121.6,
+   "place": "Taipei",
+   "region": "ASIA-PACIFIC"
+  },
+  {
+   "headline": "Myanmar Strikes Kill 49, Residents Say",
+   "label": "Junta bombs hit Mrauk-U and a wedding gathering in Kayah; more than 90 wounded.",
+   "lat": 20.6,
+   "lon": 93.2,
+   "place": "Mrauk-U",
+   "region": "ASIA-PACIFIC"
+  },
+  {
+   "headline": "UNICEF: Keep Schools Safe After Afghan Blast",
+   "label": "Toll in the Kunar depot explosion reaches 10 dead and 110 injured, most of them children.",
+   "lat": 34.9,
+   "lon": 71.2,
+   "place": "Asadabad",
+   "region": "ASIA-PACIFIC"
+  },
+  {
+   "headline": "M6.7 Quake Deep Beneath Kamchatka",
+   "label": "USGS puts the epicentre near Yelizovo, 188 km down; no tsunami threat.",
+   "lat": 53.0,
+   "lon": 158.6,
+   "place": "Kamchatka",
+   "region": "ASIA-PACIFIC"
+  },
+  {
+   "headline": "Pakistan to Send Troops to Saudi Arabia",
+   "label": "Deployment under the defence pact follows the Houthi missile attacks.",
+   "lat": 33.7,
+   "lon": 73.1,
+   "place": "Islamabad",
+   "region": "SOUTH ASIA"
+  },
+  {
+   "headline": "Measles Cases Rise in Pakistan, WHO Warns",
+   "label": "The agency flags vaccination gaps as infections climb.",
+   "lat": 24.9,
+   "lon": 67.0,
+   "place": "Karachi",
+   "region": "SOUTH ASIA"
+  },
+  {
+   "headline": "Bangladesh Parties Plan December Rallies",
+   "label": "The Awami League's future and Hasina's return dominate the debate.",
+   "lat": 23.8,
+   "lon": 90.4,
+   "place": "Dhaka",
+   "region": "SOUTH ASIA"
+  },
+  {
+   "headline": "South Sudan Extends Voter Registration",
+   "label": "Election commission adds seven days, to 5 December, for the country's first-ever polls.",
+   "lat": 4.9,
+   "lon": 31.6,
+   "place": "Juba",
+   "region": "AFRICA"
+  },
+  {
+   "headline": "Provisional Voter Register Opens in Juba",
+   "label": "Citizens get 15 days to check their names before February's first elections.",
+   "lat": 4.9,
+   "lon": 31.6,
+   "place": "Juba",
+   "region": "AFRICA"
+  },
+  {
+   "headline": "Algeria Counts Votes in Local Elections",
+   "label": "Polls close and tallying begins across the country.",
+   "lat": 36.8,
+   "lon": 3.0,
+   "place": "Algiers",
+   "region": "AFRICA"
+  },
+  {
+   "headline": "Mexico Blasts DEA Cartel Tip Hotline",
+   "label": "Sheinbaum calls the US tip lines set up in Mexico 'interference'.",
+   "lat": 19.4,
+   "lon": -99.1,
+   "place": "Mexico City",
+   "region": "NORTH AMERICA"
+  },
+  {
+   "headline": "US Repels Drones Over British Air Base",
+   "label": "Unauthorised drones fought off at RAF Lakenheath; Iran is suspected.",
+   "lat": 52.4,
+   "lon": 0.5,
+   "place": "Lakenheath",
+   "region": "NORTH AMERICA"
+  },
+  {
+   "headline": "Beach Boys Co-Founder Mike Love Dies at 85",
+   "label": "Lead singer of 'California Girls' and a voice of the band's harmonies.",
+   "lat": 34.1,
+   "lon": -118.2,
+   "place": "Los Angeles",
+   "region": "NORTH AMERICA"
+  },
+  {
+   "headline": "OpenAI Countersues Apple in Legal Fight",
+   "label": "The suit accuses Apple of pressuring vendors, escalating the summer claim.",
+   "lat": 37.8,
+   "lon": -122.4,
+   "place": "San Francisco",
+   "region": "NORTH AMERICA"
+  },
+  {
+   "headline": "El Niño Floods Force Rescues in Peru, Ecuador",
+   "label": "Heavy rain triggers evacuations along the Pacific coast.",
+   "lat": -12.0,
+   "lon": -77.0,
+   "place": "Lima",
+   "region": "LATIN AMERICA"
+  },
+  {
+   "headline": "Argentina Picks Israeli Atmos Howitzers",
+   "label": "The deal modernises the army's artillery fleet.",
+   "lat": -34.6,
+   "lon": -58.4,
+   "place": "Buenos Aires",
+   "region": "LATIN AMERICA"
+  },
+  {
+   "headline": "Protests in San Juan Over Living Costs",
+   "label": "Puerto Ricans march in the capital as living standards slide.",
+   "lat": 18.5,
+   "lon": -66.1,
+   "place": "San Juan",
+   "region": "LATIN AMERICA"
+  },
+  {
+   "headline": "Conservatives Sweep Victoria Election",
+   "label": "Labor concedes a tough night in the Australian state; One Nation set for two seats.",
+   "lat": -37.8,
+   "lon": 145.0,
+   "place": "Melbourne",
+   "region": "OCEANIA"
+  },
+  {
+   "headline": "China to Trade Green Power in Real Time",
+   "label": "Beijing builds a national market for solar and wind power to cut coal use.",
+   "lat": 39.9,
+   "lon": 116.4,
+   "place": "Beijing",
+   "region": "BUSINESS & TECH"
+  },
+  {
+   "headline": "China Factory Profits Grow Fastest in 5 Months",
+   "label": "Industrial earnings rise, though the recovery stays uneven.",
+   "lat": 31.2,
+   "lon": 121.5,
+   "place": "Shanghai",
+   "region": "BUSINESS & TECH"
+  },
+  {
+   "headline": "Google Halts Belgian AI Data Centre Build",
+   "label": "Construction stops on a site ruled illegal; the company is reviewing.",
+   "lat": 50.8,
+   "lon": 4.5,
+   "place": "Belgium",
+   "region": "BUSINESS & TECH"
+  },
+  {
+   "headline": "Brentford Rout United 4-0 at Old Trafford",
+   "label": "Pochettino's second straight 4-0 defeat leaves United in the drop zone.",
+   "lat": 53.5,
+   "lon": -2.2,
+   "place": "Manchester",
+   "region": "SPORT"
+  },
+  {
+   "headline": "Russell on Pole for Qatar Grand Prix",
+   "label": "Mercedes lock out the front row; champion Antonelli starts second, race tonight.",
+   "lat": 25.5,
+   "lon": 51.5,
+   "place": "Lusail",
+   "region": "SPORT"
+  }
+ ],
+ "timeline": [
+  {
+   "text": "Taiwan count nears end; DPP concedes Taipei",
+   "utc": "01:54"
+  },
+  {
+   "text": "Iran's navy says a tanker is ablaze in Hormuz",
+   "utc": "04:09"
+  },
+  {
+   "text": "Polls open across Spain",
+   "utc": "08:00"
+  },
+  {
+   "text": "Reuters: Myanmar strikes killed 49",
+   "utc": "08:21"
+  },
+  {
+   "text": "Coalition: three missiles downed over Saudi Arabia",
+   "utc": "09:30"
+  },
+  {
+   "text": "South Sudan registration leads Euronews bulletin",
+   "utc": "10:44"
+  },
+  {
+   "text": "Qatar Grand Prix starts in Lusail",
+   "utc": "16:00"
+  },
+  {
+   "text": "Spain polls close; exit polls released",
+   "utc": "19:00"
+  },
+  {
+   "text": "First official Spanish results expected",
+   "utc": "20:00"
+  }
+ ]
+}
